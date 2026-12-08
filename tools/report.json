@@ -1,0 +1,484 @@
+{
+ "demos_ok": 520,
+ "demos_missing": [],
+ "untranslated": [],
+ "excluded_broken": {
+  "2026-07-01-interactive-webgl-liquid-particle-typography": "texture des particules supprimée chez l'auteur",
+  "2026-05-08-animated-svg-lasso-selection": "plugins GSAP 1 « trial » réservés à CodePen",
+  "2026-05-01-seamless-infinite-css-logo-carousel": "logos supprimés chez l'auteur",
+  "2026-03-30-interactive-canvas-particle-image-effect": "reste bloquée sur « Loading… »",
+  "2026-03-27-odometer-react-number-counter": "React 19 non compatible (render supprimé)",
+  "2026-03-19-cinematic-zoom-blur-image-gallery": "script principal dans une pen privée, écran noir",
+  "2026-03-11-clipping-quadrant-image-gallery": "images de la galerie supprimées chez l'auteur",
+  "2026-03-07-react-circular-stat-dashboard": "React 19 non compatible (render supprimé)",
+  "2026-02-27-animated-sliding-digital-clock": "l'horloge ne démarre pas",
+  "2026-02-13-clip-path-shapes-explorer": "React 19 non compatible (render supprimé)",
+  "2026-01-23-staggered-gradient-skeleton-loader": "Vue absent, page blanche",
+  "2026-01-18-gsap-custombounce-loading-loader": "mélange GSAP 2 et plugins GSAP 3, animation figée",
+  "2026-01-15-smooth-parallax-scroll-layout": "images de la mise en page supprimées chez l'auteur",
+  "2026-01-12-rising-bubbles-particles-effect": "aucune particule affichée"
+ },
+ "partial": {
+  "2026-07-01-cinematic-parallax-movie-presentation-slideshow": "photos chargées depuis un site externe",
+  "2026-07-01-color-interpolated-svg-arc-time-slider": "styles de base de l'auteur manquants (pen privée)",
+  "2026-07-01-tactile-css-variable-range-slider": "styles de base de l'auteur manquants (pen privée)",
+  "2026-06-24-smart-home-react-dashboard-interface": "images de fond et tuiles manquantes",
+  "2026-06-17-procedural-css-gradient-grid-background": "fond quadrillé de l'auteur manquant (pen privée)",
+  "2026-01-01-full-screen-perspective-travel-menu-overlay": "images supprimées chez l'auteur",
+  "2026-05-28-slice-action-list-item": "styles incomplets",
+  "2026-05-08-direction-aware-3d-cube-gallery": "images supprimées chez l'auteur",
+  "2026-05-08-css-only-e-commerce-product-viewer": "image du produit supprimée chez l'auteur",
+  "2026-04-30-radial-dial-control-menu": "styles et script de base de l'auteur manquants (pen privée)",
+  "2026-04-14-expanding-view-transition-music-card": "images supprimées chez l'auteur",
+  "2026-03-31-asymmetric-svg-mask-grid-gallery": "images chargées depuis un site externe",
+  "2026-03-12-scroll-driven-view-transitions": "images supprimées chez l'auteur",
+  "2026-03-11-vue-crypto-donation-profile-card": "QR code absent (service Google arrêté)",
+  "2026-03-09-interactive-glowing-grid-cards": "icônes Font Awesome Pro indisponibles",
+  "2026-02-06-morphing-profile-card-interaction": "photo supprimée chez l'auteur",
+  "2026-02-04-expanding-split-screen-grid-navigation": "images supprimées chez l'auteur",
+  "2026-02-04-skeuomorphic-wood-texture-toggles": "textures et styles de base manquants",
+  "2026-02-02-gsap-flip-layout-expansion": "illustration supprimée chez l'auteur",
+  "2026-01-20-hyperplexed-evervault-card-hover-effect": "logo central supprimé chez l'auteur",
+  "2026-01-02-css-only-3d-animation": "images jamais publiées par l'auteur"
+ },
+ "needs_internet": {
+  "2026-06-18-interactive-3d-credit-card-form": "fonds de carte chargés depuis GitHub",
+  "2026-06-18-scroll-driven-particle-webgl-image-matrix": "three.js et GSAP chargés depuis Skypack",
+  "2026-05-07-animated-pokemon-data-dashboard": "données en direct de l'API PokéAPI",
+  "2026-05-04-flickering-torchlight-reveal-overlay": "carte chargée depuis Internet",
+  "2026-04-13-content-aware-css-cards": "images d'exemple chargées depuis Internet",
+  "2026-03-17-dotlottie-interactive-sparkle-header": "animation Lottie chargée depuis Internet",
+  "2026-03-17-lenis-smooth-scroll-gsap-page": "images chargées depuis cosmos.so",
+  "2026-03-12-css-has-character-select-screen": "portraits des personnages chargés depuis Internet",
+  "2026-03-11-matcap-instanced-disco-geometry": "textures 3D chargées depuis Internet",
+  "2026-03-04-dynamic-circular-avatar-gallery": "avatars chargés depuis pravatar.cc",
+  "2026-03-02-infinite-3d-poster-scroll-wall": "affiches de films chargées depuis TMDB",
+  "2026-02-27-interactive-3d-coverflow-gallery": "photos chargées depuis Pexels",
+  "2026-02-23-interactive-canvas-color-picker-eyedropper": "librairie ZIM et image chargées depuis Internet",
+  "2026-02-13-tactile-long-press-image-grid": "images de la grille chargées depuis Internet",
+  "2026-02-08-oculus-ii-immersive-3d-weather-station": "météo en direct de l'API Open-Meteo",
+  "2026-02-03-magnetic-video-play-button-concept": "vidéo YouTube intégrée",
+  "2026-01-12-magnifying-glass-image-zoomer": "photo chargée depuis picsum.photos"
+ },
+ "demos_with_remote_urls": {
+  "2026-07-14-draggable-zoom-grid-gallery-using-gsap": [
+   "https://assets.codepen.io/7558/orange-portrait_"
+  ],
+  "2026-07-01-color-interpolated-svg-arc-time-slider": [
+   "https://codepen.io/nicolasjesenberger/pen/GRYvOWy/d5176f9552830811da3e2bde0120cc26.css",
+   "https://codepen.io/nicolasjesenberger/pen/VwEzMrY/81eb6139c2c9b7dbc46e43d898e7d29b.js"
+  ],
+  "2026-07-01-grainy-gradient-interactive-landing-page": [
+   "https://grainy-gradients.vercel.app/noise.svg"
+  ],
+  "2026-07-01-tactile-css-variable-range-slider": [
+   "https://codepen.io/nicolasjesenberger/pen/GRYvOWy/d5176f9552830811da3e2bde0120cc26.css",
+   "https://codepen.io/nicolasjesenberger/pen/VwEzMrY/81eb6139c2c9b7dbc46e43d898e7d29b.js"
+  ],
+  "2026-06-24-dynamic-css-shape-morphing-grid": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-06-24-interactive-cursor-image-trail-gallery": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-06-24-responsive-grid-slide-carousel-gallery": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-06-24-smart-home-react-dashboard-interface": [
+   "https://blog-123-bucket.s3.amazonaws.com/wp-content/uploads/2020/11/27043913/123design.CleanTech_UVC_air_purifier_hero_01-1024x683.jpg",
+   "https://unpkg.com/browse/@types/react-dom@17.0.2/index.d.ts",
+   "https://unpkg.com/browse/@types/react@16.4.14/index.d.ts",
+   "https://www.audiocontrol.com/wp-content/uploads/2020/05/new-home-theater-web-slide-v1.jpg",
+   "https://www.netgear.com/ie/media/WiFi_page_thin_banner_mobile_tcm161-129895.jpg",
+   "https://www.tesla.com/sites/default/files/powerwall/hero/D_PW_Hero_2880x1800.jpg"
+  ],
+  "2026-06-18-elastic-string-liquid-download-button": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-06-17-procedural-css-gradient-grid-background": [
+   "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css"
+  ],
+  "2026-01-01-full-screen-perspective-travel-menu-overlay": [
+   "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434241/n2jnauiij31xa7vqwrnx.png",
+   "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434289/osfkc154kf3aztkcdcby.png",
+   "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434301/cc3hjrumxxq3061khxdu.png",
+   "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434319/rn9dvqmdyayydlomcnp8.png",
+   "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434322/fgkuhyyp1f5fhx6fi8ui.png"
+  ],
+  "2026-01-01-glossy-glassmorphic-native-progress-meters": [
+   "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css"
+  ],
+  "2026-01-01-isometric-3d-svg-morphing-chart": [
+   "https://static.wikia.nocookie.net/kpop-demon-hunters/images/3/31/Rumi_Portrait.png",
+   "https://static.wikia.nocookie.net/kpop-demon-hunters/images/9/90/Mira_Portrait.png",
+   "https://static.wikia.nocookie.net/kpop-demon-hunters/images/9/98/Zoey_Portrait.png"
+  ],
+  "2026-01-01-numberflow-floating-range-pips-slider": [
+   "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css"
+  ],
+  "2026-06-03-direction-aware-css-box-shadow": [
+   "https://highlightjs.org/static/demo/styles/night-owl.css"
+  ],
+  "2026-05-28-slice-action-list-item": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-1col-dnld-e29e0436f93d2f9c430fde5f3da66f94493fdca66351408ab0f96e2ec518ab17.png"
+  ],
+  "2026-05-27-curtain-transition-navigation-menu": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-05-08-direction-aware-3d-cube-gallery": [
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-angus.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-aurora.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-bride.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-d.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-dali.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-huitzi.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-man.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v2.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v3.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-worms.png",
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-xrays.png"
+  ],
+  "2026-05-08-css-only-e-commerce-product-viewer": [
+   "https://assets.codepen.io/1462889/ch1.png",
+   "https://assets.codepen.io/1462889/ch2.png",
+   "https://assets.codepen.io/1462889/ch3.png",
+   "https://assets.codepen.io/1462889/ch4.png",
+   "https://assets.codepen.io/1462889/ch5.png",
+   "https://assets.codepen.io/1462889/ch6.png",
+   "https://assets.codepen.io/1462889/fcy.png",
+   "https://assets.codepen.io/1462889/mat1.jpg",
+   "https://assets.codepen.io/1462889/mat2.jpg",
+   "https://assets.codepen.io/1462889/mat3.jpg",
+   "https://assets.codepen.io/1462889/mat4.jpg",
+   "https://assets.codepen.io/1462889/mat5.jpg",
+   "https://assets.codepen.io/1462889/mat6.jpg"
+  ],
+  "2026-05-08-pixijs-displacement-ripple-zoom": [
+   "https://www.greensock.com/js/src/utils/SplitText.min.js"
+  ],
+  "2026-04-30-fluid-flexbox-accordion-carousel": [
+   "https://codepen.io/simeydotme/pen/WNawZXp/be618208e9e17abe52c0fc63379e5f88.css"
+  ],
+  "2026-04-30-radial-dial-control-menu": [
+   "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.css",
+   "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.js"
+  ],
+  "2026-04-28-draggable-grid-sorting-interface": [
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/106114/cursor.png),move"
+  ],
+  "2026-04-15-container-aware-plotly-chart": [
+   "http://localhost:3000/build/plotly.js"
+  ],
+  "2026-04-14-expanding-view-transition-music-card": [
+   "https://assets.codepen.io/97137/avatar__eletronic__singer.png",
+   "https://assets.codepen.io/97137/mouse_with_clothes.png"
+  ],
+  "2026-04-12-3d-rotating-value-dial": [
+   "https://amitsh.com/codepen/watchOnYoutube.js#https://youtube.com/live/9vSFSF9_u4s"
+  ],
+  "2026-03-25-circular-variable-font-loading-spinner": [
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/57225/IBMPlexSansVar-Roman.woff2"
+  ],
+  "2026-03-25-interactive-vertical-parallax-cursor-navigation": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-25-layered-dynamic-card-swiper": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-25-mouse-reactive-floating-image-gallery": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-20-gsap-scrolltrigger-list-expansion": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-03-12-scroll-driven-view-transitions": [
+   "https://assets.codepen.io/197359/flower-blue.png",
+   "https://assets.codepen.io/197359/flower-purple.png",
+   "https://assets.codepen.io/197359/flower-red.png",
+   "https://assets.codepen.io/197359/flower-white.png",
+   "https://assets.codepen.io/197359/flower-yellow.png"
+  ],
+  "2026-03-11-vue-crypto-donation-profile-card": [
+   "https://static.codepen.io/assets/profile/profile-bg-8ff33bd9518be912289d4620cb48f21eb5c9a2e0b9577484126cfe10a5fb354f.svg"
+  ],
+  "2026-03-11-matcap-instanced-disco-geometry": [
+   "https://assets.codepen.io/959327/matcap-crystal.png"
+  ],
+  "2026-03-10-animated-power-up-button": [
+   "https://sui-test.live.solas.britishcouncil.digital/0.3.8332/fonts/BritishCouncilSansW05-Headline.woff2"
+  ],
+  "2026-03-09-adaptive-morphing-mouse-cursor-trailer": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-09-cinematic-parallax-reactive-navigation-menu": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-09-interactive-glowing-grid-cards": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-03-05-animated-star-toggle-switch": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-03-05-shattering-image-gallery-transition": [
+   "https://codepen.io/soju22/pen/PoZLGJj/4aeaa568d7a4f3459bcde0e70b10f35a.css"
+  ],
+  "2026-03-03-staggered-particle-blob-effect": [
+   "https://codepen.io/juliangarnier/pen/ByaMBKr/31455c4a32d8ef013c00f904985e6268.css"
+  ],
+  "2026-03-02-pure-css-e-commerce-product-filter": [
+   "https://e1.pxfuel.com/desktop-wallpaper/474/1022/desktop-wallpaper-running-motivation-thumbnail.jpg"
+  ],
+  "2026-03-02-neon-3d-seven-segment-digital-clock": [
+   "https://abload.de/img/nice-bg3jbj23.png"
+  ],
+  "2026-02-25-interactive-download-folder-animation": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-02-25-hover-image-reveal-custom-cursor": [
+   "https://assets.codepen.io/1462889/back-page.svg",
+   "https://assets.codepen.io/1462889/fcb.png",
+   "https://assets.codepen.io/1462889/sl1.jpg",
+   "https://assets.codepen.io/1462889/sl2.jpg",
+   "https://assets.codepen.io/1462889/sl3.jpg",
+   "https://assets.codepen.io/1462889/sl4.jpg"
+  ],
+  "2026-02-16-mega-dropdown-navigation": [
+   "https://github.com/mobalti/layout-craft/blob/main/lib/utilities.css"
+  ],
+  "2026-02-15-dynamic-article-hover-cursor": [
+   "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500,900&display=swap"
+  ],
+  "2026-02-14-sparkling-gradient-text-highlight": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-02-13-mouse-driven-split-reveal": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-02-13-tactile-long-press-image-grid": [
+   "https://s3-us-west-2.amazonaws.com/s.cdpn.io/443195/ImageGridHover%20("
+  ],
+  "2026-02-11-elastic-animated-star-rating": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-02-11-morphing-liquid-toggle-switch": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-02-08-3d-glass-photo-lens": [
+   "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/zhgezhda_2k.hdr"
+  ],
+  "2026-02-06-morphing-profile-card-interaction": [
+   "https://assets.codepen.io/1506195/paul-atreides.jpg"
+  ],
+  "2026-02-04-expanding-split-screen-grid-navigation": [
+   "https://assets.codepen.io/3341051/interior1.jpg",
+   "https://assets.codepen.io/3341051/interior2.jpg",
+   "https://assets.codepen.io/3341051/interior3.jpg",
+   "https://assets.codepen.io/3341051/interior4.jpg"
+  ],
+  "2026-02-04-skeuomorphic-wood-texture-toggles": [
+   "https://assets.codepen.io/4175254/wood-pattern.png",
+   "https://codepen.io/nicolasjesenberger/pen/GRYvOWy/d5176f9552830811da3e2bde0120cc26.css",
+   "https://codepen.io/nicolasjesenberger/pen/VwEzMrY/81eb6139c2c9b7dbc46e43d898e7d29b.js"
+  ],
+  "2026-02-03-cinematic-black-magic-volume-knob": [
+   "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.css",
+   "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.js"
+  ],
+  "2026-02-03-holographic-3d-interactive-card": [
+   "https://codepen.io/konstantindenerz/pen/KKxvdPq.css"
+  ],
+  "2026-02-03-magnetic-video-play-button-concept": [
+   "https://fonts.googleapis.com/css?family=IBM",
+   "https://github.com/juxtopposed/codepen/blob/main/videoplayback.mp4?raw=true"
+  ],
+  "2026-02-02-gsap-flip-layout-expansion": [
+   "https://assets.codepen.io/756881/person.svg"
+  ],
+  "2026-02-01-twitch-style-gradient-hover-card": [
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-01-28-react-filterable-image-gallery": [
+   "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/4.jpg?raw=true",
+   "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/5.jpg?raw=true",
+   "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/6.jpg?raw=true"
+  ],
+  "2026-01-28-tearing-paper-photo-gallery": [
+   "https://assets.codepen.io/557388/border.png",
+   "https://assets.codepen.io/557388/photo-1.jpg",
+   "https://assets.codepen.io/557388/photo-2.jpg",
+   "https://assets.codepen.io/557388/photo-3.jpg",
+   "https://assets.codepen.io/557388/photo-4.jpg",
+   "https://assets.codepen.io/557388/photo-5.jpg",
+   "https://assets.codepen.io/557388/photo-6.jpg",
+   "https://assets.codepen.io/557388/photo-7.jpg",
+   "https://assets.codepen.io/557388/rip.jpg"
+  ],
+  "2026-01-26-elastic-svg-morphing-form-controls": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-01-26-gsap-svg-circle-unwrapping-animation": [
+   "https://use.typekit.net/xlj8lcy.css"
+  ],
+  "2026-01-22-accessibility-contrast-controller-popover": [
+   "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css"
+  ],
+  "2026-01-22-synchronized-pure-css-skeleton-loader": [
+   "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css"
+  ],
+  "2026-01-20-hyperplexed-evervault-card-hover-effect": [
+   "https://assets.codepen.io/1468070/Hyperplexed+Logo+-+Color+5.svg",
+   "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js"
+  ],
+  "2026-01-20-pure-css-synthwave-80s-animation": [
+   "https://codepen.io/konstantindenerz/pen/KKxvdPq.css",
+   "https://codepen.io/konstantindenerz/pen/mdGpxKg.js"
+  ],
+  "2026-01-16-elastic-morphing-dot-pagination": [
+   "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg"
+  ],
+  "2026-01-02-10-simple-yet-cool-popular-effects-in-modern-ui": [
+   "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400:700&display=swap"
+  ]
+ },
+ "failed_urls": {
+  "https://assets.codepen.io/7558/orange-portrait_": "HTTP Error 404: Not Found",
+  "https://codepen.io/nicolasjesenberger/pen/GRYvOWy/d5176f9552830811da3e2bde0120cc26.css": "HTTP Error 403: Forbidden",
+  "https://codepen.io/nicolasjesenberger/pen/VwEzMrY/81eb6139c2c9b7dbc46e43d898e7d29b.js": "HTTP Error 403: Forbidden",
+  "https://grainy-gradients.vercel.app/noise.svg": "HTTP Error 402: Payment Required",
+  "https://assets.codepen.io/108082/Noise.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/108082/particle.png": "HTTP Error 404: Not Found",
+  "https://codepen.io/Hyperplexed/pen/xxYJYjM/54407644e24173ad6019b766443bf2a6.js": "HTTP Error 403: Forbidden",
+  "https://blog-123-bucket.s3.amazonaws.com/wp-content/uploads/2020/11/27043913/123design.CleanTech_UVC_air_purifier_hero_01-1024x683.jpg": "HTTP Error 404: Not Found",
+  "https://www.netgear.com/ie/media/WiFi_page_thin_banner_mobile_tcm161-129895.jpg": "HTTP Error 404: Not Found",
+  "https://www.audiocontrol.com/wp-content/uploads/2020/05/new-home-theater-web-slide-v1.jpg": "HTTP Error 404: Not Found",
+  "https://www.tesla.com/sites/default/files/powerwall/hero/D_PW_Hero_2880x1800.jpg": "HTTP Error 403: Forbidden",
+  "https://kit.fontawesome.com/a076d05399.js": "HTTP Error 403: Forbidden",
+  "https://unpkg.com/browse/@types/react@16.4.14/index.d.ts": "html response",
+  "https://unpkg.com/browse/@types/react-dom@17.0.2/index.d.ts": "html response",
+  "https://kit.fontawesome.com/dafc7c6349.js": "HTTP Error 403: Forbidden",
+  "https://cdn.dribbble.com/assets/dribbble-ball-mark-2bd45f09c2fb58dbbfb44766d5d1d07c5a12972d602ef8b32204d28fa3dda554.svg": "HTTP Error 404: Not Found",
+  "https://codepen.io/simeydotme/pen/jEOaeNd/63809857734821de257097bf620e7121.css": "HTTP Error 403: Forbidden",
+  "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434289/osfkc154kf3aztkcdcby.png": "HTTP Error 401: Unauthorized",
+  "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434301/cc3hjrumxxq3061khxdu.png": "HTTP Error 401: Unauthorized",
+  "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434322/fgkuhyyp1f5fhx6fi8ui.png": "HTTP Error 401: Unauthorized",
+  "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434241/n2jnauiij31xa7vqwrnx.png": "HTTP Error 401: Unauthorized",
+  "https://res.cloudinary.com/dbsuruevi/image/upload/v1757434319/rn9dvqmdyayydlomcnp8.png": "HTTP Error 401: Unauthorized",
+  "https://static.wikia.nocookie.net/kpop-demon-hunters/images/3/31/Rumi_Portrait.png": "HTTP Error 403: Forbidden",
+  "https://static.wikia.nocookie.net/kpop-demon-hunters/images/9/98/Zoey_Portrait.png": "HTTP Error 403: Forbidden",
+  "https://static.wikia.nocookie.net/kpop-demon-hunters/images/9/90/Mira_Portrait.png": "HTTP Error 403: Forbidden",
+  "https://highlightjs.org/static/demo/styles/night-owl.css": "html response",
+  "https://cdn.dribbble.com/assets/dribbble-ball-1col-dnld-e29e0436f93d2f9c430fde5f3da66f94493fdca66351408ab0f96e2ec518ab17.png": "HTTP Error 404: Not Found",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-angus.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-aurora.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-bride.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-d.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-dali.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-huitzi.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-man.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v2.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-v3.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-worms.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/9473/i-xrays.png": "HTTP Error 403: Forbidden",
+  "https://assets.codepen.io/1462889/mat1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/mat2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/mat3.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/mat4.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/mat5.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/mat6.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch1.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch2.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch3.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch4.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch5.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/ch6.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/fcy.png": "HTTP Error 404: Not Found",
+  "https://www.greensock.com/js/src/utils/SplitText.min.js": "HTTP Error 404: Not Found",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/1.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/2.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/3.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/4.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/5.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/6.png": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/557257/7.png": "HTTP Error 403: Forbidden",
+  "https://codepen.io/simeydotme/pen/WNawZXp/be618208e9e17abe52c0fc63379e5f88.css": "HTTP Error 403: Forbidden",
+  "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.css": "HTTP Error 403: Forbidden",
+  "https://codepen.io/LukyVj/pen/JjavKEX/ca2344eb8511404c494dd71d1ca8f1a7.js": "HTTP Error 403: Forbidden",
+  "http://localhost:3000/build/plotly.js": "<urlopen error [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée>",
+  "https://assets.codepen.io/97137/avatar__eletronic__singer.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/97137/mouse_with_clothes.png": "HTTP Error 404: Not Found",
+  "https://amitsh.com/codepen/watchOnYoutube.js#https://youtube.com/live/9vSFSF9_u4s": "HTTP Error 404: Not Found",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/57225/IBMPlexSansVar-Roman.woff2": "HTTP Error 403: Forbidden",
+  "https://unpkg.com/open-props@1.7.23/%23a": "HTTP Error 404: Not Found",
+  "https://github.com/evanw/glfx.js": "html response",
+  "https://codepen.io/soju22/pen/PoZLGJj/4aeaa568d7a4f3459bcde0e70b10f35a.css": "HTTP Error 403: Forbidden",
+  "https://assets.codepen.io/197359/flower-white.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/197359/flower-yellow.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/197359/flower-blue.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/197359/flower-red.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/197359/flower-purple.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/162656/castle1-unsplash.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/162656/castle2-unsplash.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/162656/castle3-unsplash.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/162656/castle4-unsplash.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/162656/george-martsoukos-small-logo.svg": "HTTP Error 404: Not Found",
+  "https://static.codepen.io/assets/profile/profile-bg-8ff33bd9518be912289d4620cb48f21eb5c9a2e0b9577484126cfe10a5fb354f.svg": "HTTP Error 403: Forbidden",
+  "https://assets.codepen.io/959327/matcap-crystal.png": "HTTP Error 404: Not Found",
+  "https://sui-test.live.solas.britishcouncil.digital/0.3.8332/fonts/BritishCouncilSansW05-Headline.woff2": "HTTP Error 404: Not Found",
+  "https://codepen.io/juliangarnier/pen/ByaMBKr/31455c4a32d8ef013c00f904985e6268.css": "HTTP Error 403: Forbidden",
+  "https://e1.pxfuel.com/desktop-wallpaper/474/1022/desktop-wallpaper-running-motivation-thumbnail.jpg": "HTTP Error 403: Forbidden",
+  "https://abload.de/img/nice-bg3jbj23.png": "HTTP Error 410: Gone",
+  "https://assets.codepen.io/1462889/back-page.svg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/sl1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/sl2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/sl3.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/sl4.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1462889/fcb.png": "HTTP Error 404: Not Found",
+  "https://github.com/mobalti/layout-craft/blob/main/lib/utilities.css": "html response",
+  "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500,900&display=swap": "HTTP Error 400: Bad Request",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/443195/ImageGridHover%20": "HTTP Error 403: Forbidden",
+  "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/zhgezhda_2k.hdr": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/1506195/paul-atreides.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/3341051/interior1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/3341051/interior2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/3341051/interior3.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/3341051/interior4.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/4175254/wood-pattern.png": "HTTP Error 404: Not Found",
+  "https://fonts.googleapis.com/css?family=IBM": "HTTP Error 400: Bad Request",
+  "https://github.com/juxtopposed/codepen/blob/main/videoplayback.mp4?raw=true": "HTTP Error 429: Too Many Requests",
+  "https://assets.codepen.io/756881/person.svg": "HTTP Error 404: Not Found",
+  "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/4.jpg?raw=true": "HTTP Error 429: Too Many Requests",
+  "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/5.jpg?raw=true": "HTTP Error 429: Too Many Requests",
+  "https://github.com/OlgaKoplik/CodePen/blob/master/filterGallery/6.jpg?raw=true": "HTTP Error 429: Too Many Requests",
+  "https://assets.codepen.io/557388/photo-4.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-3.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/rip.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/border.png": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-6.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-7.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/557388/photo-5.jpg": "HTTP Error 404: Not Found",
+  "https://use.typekit.net/xlj8lcy.css": "HTTP Error 404: Not Found",
+  "https://cdn.jsdelivr.net/npm/@tailwindcss/theme.css": "HTTP Error 404: Not Found",
+  "https://cdn.jsdelivr.net/npm/@tailwindcss/preflight.css": "HTTP Error 404: Not Found",
+  "https://cdn.jsdelivr.net/npm/@tailwindcss/utilities.css": "HTTP Error 404: Not Found",
+  "https://esm.sh/svelte-range-slider-pips@4.0.8/es2022/svelte-range-slider-pips.mjs": "HTTP Error 500: Internal Server Error",
+  "https://assets.codepen.io/1468070/Hyperplexed+Logo+-+Color+5.svg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-intro-1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-intro-2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-1.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-2.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-3.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-4.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-5.jpg": "HTTP Error 404: Not Found",
+  "https://assets.codepen.io/61488/duda-6.jpg": "HTTP Error 404: Not Found",
+  "https://cdn.matteobruni.it/images/particles/GitHub-Mark-120px-plus.png": "<urlopen error [Errno 11001] getaddrinfo failed>",
+  "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400:700&display=swap": "HTTP Error 400: Bad Request",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/106114/cursor.png),move": "HTTP Error 403: Forbidden",
+  "https://s3-us-west-2.amazonaws.com/s.cdpn.io/443195/ImageGridHover%20(": "HTTP Error 403: Forbidden",
+  "https://codepen.io/konstantindenerz/pen/KKxvdPq.css": "pen has no css",
+  "https://codepen.io/konstantindenerz/pen/mdGpxKg.js": "pen has no js"
+ }
+}

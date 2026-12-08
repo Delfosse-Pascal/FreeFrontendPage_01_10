@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front Gallery — démos front-end en local</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M10 11l-5 5 5 5M22 11l5 5-5 5M18 8l-4 16' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>
+    // apply saved theme before first paint
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#" aria-label="Accueil">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Front Gallery</span>
+      </a>
+      <label class="search">
+        <span class="visually-hidden">Rechercher</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Rechercher : bouton, GSAP, three.js, auteur…" autocomplete="off">
+      </label>
+      <button id="theme" class="icon-btn" type="button" aria-label="Changer de thème" title="Thème clair / sombre">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <h1>Démos front-end, 100&nbsp;% en local</h1>
+      <p id="summary" class="muted"></p>
+    </section>
+
+    <div class="filters" role="toolbar" aria-label="Filtres">
+      <div id="techs" class="chip-row"></div>
+      <label class="select">
+        <span class="visually-hidden">Niveau</span>
+        <select id="level"><option value="">Tous niveaux</option></select>
+      </label>
+    </div>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <nav id="pager" class="pager" aria-label="Pagination"></nav>
+  </main>
+
+  <footer class="wrap site-foot muted">
+    Code des démos : leurs auteurs respectifs (nom sur chaque carte). Copie locale à usage personnel.
+  </footer>
+
+  <dialog id="modal" aria-labelledby="m-title">
+    <div class="m-head">
+      <div class="m-title-wrap">
+        <h2 id="m-title"></h2>
+        <p id="m-sub" class="muted"></p>
+      </div>
+      <div class="m-tabs" role="tablist" id="m-tabs"></div>
+      <div class="m-actions">
+        <a id="m-open" class="btn ghost" target="_blank" rel="noopener">Nouvel onglet</a>
+        <button id="m-copy" class="btn ghost" type="button">Copier</button>
+        <a id="m-zip" class="btn primary" download>ZIP</a>
+        <button id="m-close" class="icon-btn" type="button" aria-label="Fermer">✕</button>
+      </div>
+    </div>
+    <div class="m-body">
+      <iframe id="m-frame" title="Aperçu de la démo" sandbox="allow-scripts allow-same-origin allow-forms allow-modals allow-popups allow-pointer-lock allow-downloads" allow="clipboard-write; fullscreen; accelerometer; gyroscope"></iframe>
+      <pre id="m-code" class="code" hidden><code></code></pre>
+      <div id="m-none" class="m-none" hidden></div>
+    </div>
+    <p id="m-info" class="m-info muted"></p>
+  </dialog>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
